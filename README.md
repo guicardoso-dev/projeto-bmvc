@@ -5,7 +5,7 @@ O cliente faz pedidos pelo cardápio, a cozinha gerencia os pedidos em uma área
 
 ## Vídeo de apresentação
 
-🎥 [Link do vídeo no YouTube](COLE_O_LINK_AQUI)
+🎥 [Link do vídeo no YouTube](https://youtu.be/_aw5-H10rYk)
 
 ## Como executar
 
