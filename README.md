@@ -48,11 +48,3 @@ app/
 └── views/html/               templates .tpl
 ```
 
-## Conceitos de Orientação a Objetos
-
-- **Abstração**: `Entidade` é uma classe abstrata (`ABC`) com o método abstrato `to_dict()`.
-- **Herança**: `Produto`, `Pedido` e `Usuario` herdam de `Entidade`.
-- **Encapsulamento**: atributos privados (`__atributo`) acessados por `@property`, com validação nos setters de `Produto`.
-- **Polimorfismo**: `Repositorio` grava qualquer entidade chamando `to_dict()`, e cada classe implementa o seu.
-- **Composição**: `Application` possui um `DataRecord`, que possui três objetos `Repositorio`.
-- **Métodos de classe e estáticos**: `Pedido.novo()` cria um pedido a partir de um `Produto` e `Usuario.gerar_hash()` gera o hash da senha.
